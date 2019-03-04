@@ -1,1 +1,1 @@
-https://github.com/Tqiyun/homework/wiki/help/test/test2
+https://github.com/Tqiyun/homework/wiki/help/1/test2
